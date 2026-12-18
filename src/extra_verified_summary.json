@@ -1,0 +1,57 @@
+{
+  "batch_reactor_sim": {
+    "sim_h_ms": 300,
+    "certified_gamma": 0.4195,
+    "finsler_brl_gamma": 0.4104,
+    "empirical_L2_gain": 0.1101,
+    "K_sim": [
+      [
+        0.2434,
+        -0.3543,
+        -0.1724,
+        -0.2083
+      ],
+      [
+        1.4071,
+        0.0297,
+        0.8669,
+        -0.6231
+      ]
+    ],
+    "open_loop_eigs": [
+      1.991,
+      0.0635,
+      -5.0566,
+      -8.6659
+    ]
+  },
+  "dual_delay_sim": {
+    "h_bar_x": 0.85,
+    "mu_x": 0.3,
+    "mu_u": 0.65,
+    "open_loop_Ku0_norm_at_20s": 63.66,
+    "hu_1.52": {
+      "certified_gamma_BL2": 1.6055,
+      "certified_gamma_Jensen": 4.6067,
+      "empirical_L2_gain_BL2": 0.4605,
+      "state_norm_at_20s": 0.000971,
+      "K_u": [
+        [
+          -0.5794,
+          -0.3506
+        ]
+      ]
+    },
+    "hu_1.65": {
+      "certified_gamma_BL2": 2.5224,
+      "empirical_L2_gain_BL2": 0.5022,
+      "state_norm_at_20s": 0.000316,
+      "K_u": [
+        [
+          -0.5315,
+          -0.3136
+        ]
+      ]
+    }
+  }
+}
